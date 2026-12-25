@@ -1,0 +1,10 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "orca ade is a harmony app. It is an orca client for orca(https://github.com/stablyai/orca)",
+  "main": "",
+  "author": "hjy",
+  "license": "MIT",
+  "dependencies": {}
+}
+

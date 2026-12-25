@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Orca ADE · HarmonyOS background layer</title>
+  <desc>Opaque deep-sea gradient layer for the HarmonyOS layered app icon.</desc>
+  <defs>
+    <linearGradient id="sea" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E5065"/>
+      <stop offset=".5" stop-color="#073447"/>
+      <stop offset="1" stop-color="#031B26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="512" cy="380" r="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4CCDDD" stop-opacity=".38"/>
+      <stop offset=".6" stop-color="#2893B0" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#2893B0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="deep-sea-background">
+    <rect width="1024" height="1024" fill="url(#sea)"/>
+    <rect width="1024" height="1024" fill="url(#glow)"/>
+  </g>
+</svg>

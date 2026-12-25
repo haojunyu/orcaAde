@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 1024 1024">
+  <title>Orca ADE · HarmonyOS start window icon</title>
+  <defs>
+    <clipPath id="start-window-clip">
+      <rect x="0" y="0" width="1024" height="1024" rx="256" ry="256"/>
+    </clipPath>
+    <linearGradient id="sea" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E5065"/>
+      <stop offset=".5" stop-color="#073447"/>
+      <stop offset="1" stop-color="#031B26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="512" cy="380" r="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4CCDDD" stop-opacity=".38"/>
+      <stop offset=".6" stop-color="#2893B0" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#2893B0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ice" x1="512" y1="250" x2="512" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D7EEF2"/>
+    </linearGradient>
+    <linearGradient id="current" x1="150" y1="690" x2="870" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6BF0E5"/>
+      <stop offset=".5" stop-color="#36C8D8"/>
+      <stop offset="1" stop-color="#2F8DCF"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="760" y1="160" x2="885" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD6A5"/>
+      <stop offset="1" stop-color="#E9905E"/>
+    </linearGradient>
+    <filter id="letter-shadow" x="64" y="340" width="896" height="448" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#00131C" flood-opacity=".38"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#start-window-clip)">
+  <g id="deep-sea-background">
+    <rect width="1024" height="1024" fill="url(#sea)"/>
+    <rect width="1024" height="1024" fill="url(#glow)"/>
+  </g>
+  <g id="wordmark">
+    <path fill="url(#spark)" transform="translate(393.83 267.00)" d="M 20.76 44.52 Q 14.28 44.52 9.63 41.82 Q 4.98 39.12 2.49 34.14 Q 0 29.16 0 22.32 Q 0 15.48 2.49 10.47 Q 4.98 5.46 9.63 2.73 Q 14.28 0 20.76 0 Q 27.24 0 31.89 2.73 Q 36.54 5.46 39.03 10.47 Q 41.52 15.48 41.52 22.32 Q 41.52 29.16 39.03 34.14 Q 36.54 39.12 31.89 41.82 Q 27.24 44.52 20.76 44.52 Z M 20.76 36.84 Q 26.1 36.84 29.1 33.03 Q 32.1 29.22 32.1 22.32 Q 32.1 15.42 29.1 11.55 Q 26.1 7.68 20.76 7.68 Q 15.42 7.68 12.42 11.55 Q 9.42 15.42 9.42 22.32 Q 9.42 29.22 12.42 33.03 Q 15.42 36.84 20.76 36.84 Z M 70.9 43.56 L 70.9 0.96 L 89.56 0.96 Q 94.24 0.96 97.66 2.52 Q 101.08 4.08 102.97 6.93 Q 104.86 9.78 104.86 13.68 Q 104.86 17.58 102.79 20.28 Q 100.72 22.98 97.36 24 Q 103.66 24.9 104.2 31.32 L 105.28 43.56 L 95.98 43.56 L 95.2 32.76 Q 95.02 30.3 93.67 29.13 Q 92.32 27.96 89.08 27.96 L 80.02 27.96 L 80.02 43.56 Z M 80.02 20.34 L 88.54 20.34 Q 91.84 20.34 93.67 18.81 Q 95.5 17.28 95.5 14.46 Q 95.5 11.58 93.64 10.11 Q 91.78 8.64 88.24 8.64 L 80.02 8.64 Z M 151.88 44.52 Q 146.06 44.52 141.56 41.88 Q 137.06 39.24 134.48 34.26 Q 131.9 29.28 131.9 22.32 Q 131.9 15.54 134.39 10.53 Q 136.88 5.52 141.41 2.76 Q 145.94 0 152.06 0 Q 160.4 0 165.02 4.11 Q 169.64 8.22 171.02 15.84 L 161.54 16.2 Q 160.82 12.18 158.42 9.93 Q 156.02 7.68 152.06 7.68 Q 146.96 7.68 144.14 11.67 Q 141.32 15.66 141.32 22.32 Q 141.32 29.04 144.2 32.94 Q 147.08 36.84 152 36.84 Q 156.26 36.84 158.66 34.41 Q 161.06 31.98 161.66 27.66 L 171.2 28.02 Q 169.88 35.82 165.05 40.17 Q 160.22 44.52 151.88 44.52 Z M 194.82 43.56 L 210.18 0.96 L 220.98 0.96 L 236.34 43.56 L 226.86 43.56 L 223.74 34.5 L 207.36 34.5 L 204.24 43.56 Z M 209.94 27 L 221.22 27 L 215.58 10.56 Z"/>
+    <g filter="url(#letter-shadow)" fill="url(#ice)" stroke="url(#ice)" stroke-width="5" stroke-linejoin="round">
+      <path transform="translate(188.72 427.00)" d="M 0 241.4 L 87.04 0 L 148.24 0 L 235.28 241.4 L 181.56 241.4 L 163.88 190.06 L 71.06 190.06 L 53.38 241.4 Z M 85.68 147.56 L 149.6 147.56 L 117.64 54.4 Z M 244.06 241.4 L 244.06 0 L 327.36 0 Q 385.84 0 417.63 31.45 Q 449.42 62.9 449.42 121.04 Q 449.42 178.84 418.14 210.12 Q 386.86 241.4 329.4 241.4 Z M 295.74 197.88 L 327.36 197.88 Q 362.38 197.88 379.21 179.01 Q 396.04 160.14 396.04 120.7 Q 396.04 81.6 379.21 62.56 Q 362.38 43.52 327.36 43.52 L 295.74 43.52 Z M 475.88 241.4 L 475.88 0 L 643.84 0 L 643.84 43.52 L 527.56 43.52 L 527.56 98.94 L 639.76 98.94 L 639.76 141.78 L 527.56 141.78 L 527.56 197.88 L 646.56 197.88 L 646.56 241.4 Z"/>
+    </g>
+  </g>
+  <g id="currents" fill="none" stroke-linecap="round">
+    <path d="M 160 748 C 300 714 358 765 512 756 C 658 747 713 692 864 722" stroke="url(#current)" stroke-width="35"/>
+    <path d="M 190 816 C 310 793 392 828 512 819 C 646 809 716 784 838 796" stroke="#3E9DB9" stroke-opacity=".45" stroke-width="16"/>
+  </g>
+  <path id="agent-spark" d="M 776 180 C 784 219 797 233 840 250 C 797 267 784 281 776 320 C 768 281 755 267 712 250 C 755 233 768 219 776 180 Z" fill="url(#spark)"/>
+  </g>
+</svg>
