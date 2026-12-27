@@ -6,11 +6,11 @@
     },
     {
       "name": "module_desc",
-      "value": "Orca HarmonyOS 平板伴侣客户端"
+      "value": "Orca HarmonyOS 平板客户端"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "Orca HarmonyOS 伴侣客户端"
+      "value": "Orca HarmonyOS 客户端"
     }
   ]
 }

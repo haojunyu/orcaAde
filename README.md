@@ -88,7 +88,9 @@ devecocli run --device "MatePad Pro 13"
 
 
 
+## 常用命令
 
+### 代码提交开发
 
 ```bash
 ## orca 目录
@@ -116,3 +118,17 @@ git add harmony
 git commit -m "Update harmony submodule"
 git push origin harmony
 ```
+
+### 日志监控
+
+```bash
+## devecocli 工具
+devecocli log --device "127.0.0.1:5555" --bundle-name com.yixuanju.orca --tail 200  # 最近200个
+devecocli log --device "127.0.0.1:5555" --bundle-name com.yixuanju.orca --level I -e Orca --follow  # 实时跟随
+devecocli log --device "127.0.0.1:5555" --bundle-name com.yixuanju.orca --level I --follow | grep Orca
+
+## hdc shell hilog
+/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/toolchains/hdc -t 127.0.0.1:5555 shell hilog -L I -T Orca 
+
+```
+
