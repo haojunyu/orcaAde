@@ -51,7 +51,8 @@ harmony/
 
 ```bash
 # 1. 在仓库根目录构建真实的移动 Web Bundle（输出到 out/mobile-web）
-pnpm install --frozen-lockfile --ignore-scripts
+pnpm install --frozen-lockfile --ignore-scripts --registry=https://registry.npmjs.org/
+pnpm -C mobile install --frozen-lockfile --registry=https://registry.npmjs.org/
 pnpm build:mobile-web
 
 # 2. 启动本地测试宿主（默认端口 6799，日志打印 pairing code / pairing url）
@@ -84,3 +85,34 @@ devecocli run --device "MatePad Pro 13"
 - 宿主 Web Bundle 每个资源都按 manifest 声明的 SHA-256 与字节数校验后才落盘；渲染时只从校验过的 generation 目录响应。
 - Web 内容运行在每次会话随机生成的私有源 `orca-mobile-web://<sessionId>` 下，响应带严格 CSP、`Cache-Control: no-store`、`Referrer-Policy: no-referrer` 与 `X-Content-Type-Options: nosniff`；首脚本注入网络 API 阻断并安装 `orcaBridge`。
 - 页面只能通过 WebMessagePort 调用允许的原生动词与 RPC 方法；客户端身份占位符在原生侧替换为已认证设备身份。
+
+
+
+
+
+```bash
+## orca 目录
+# 从子模块远端拉取 .gitmodules 中配置的分支（main）的最新提交
+git submodule update --remote harmony
+
+## orca worktree
+git submodule update --init --recursive
+
+## orca 目录提交 harmony 目录下的变动
+### 1. 切换到 harmony 目录，拉去最新的 main 分支。
+cd harmony
+git fetch origin
+git switch main
+git pull origin main
+
+### 2. 提交并推送子模块里的改动
+git add README.md
+git commit -m "Update harmony README"
+git push origin main
+
+# 3. 回 orca，记录新的子模块 commit
+cd ..
+git add harmony
+git commit -m "Update harmony submodule"
+git push origin harmony
+```
